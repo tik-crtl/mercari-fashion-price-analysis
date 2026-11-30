@@ -1,0 +1,19 @@
+# raw data (download from Kaggle, too large for GitHub)
+data/*
+!data/README.md
+*.tsv
+*.7z
+*.csv.zip
+kaggle.json
+
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# streamlit secrets / OS files
+.streamlit/secrets.toml
+.DS_Store
