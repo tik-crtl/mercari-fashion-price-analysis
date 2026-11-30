@@ -1,0 +1,9 @@
+group,mean_abs_shap
+Category,0.159
+Item name (words),0.156
+Description (words),0.126
+Brand,0.115
+Shipping,0.084
+Condition,0.08
+Description length / count,0.029
+Keyword flags,0.027

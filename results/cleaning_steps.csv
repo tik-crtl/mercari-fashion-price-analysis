@@ -1,0 +1,5 @@
+step,rows
+Original training data,1482535
+After removing price = $0,1481661
+After keeping Women + Men,757599
+Random sample,50000

@@ -1,0 +1,17 @@
+{
+  "treated_matched": 19397,
+  "treated_total": 19397,
+  "unique_controls": 3209,
+  "max_smd_before": 0.355,
+  "max_smd_after": 0.029,
+  "share_smd_below_0_1_after": 1.0,
+  "naive_log_diff": -0.226,
+  "att_log_diff": -0.139,
+  "naive_pct": -0.202,
+  "att_pct": -0.13,
+  "att_ci_low_pct": -0.139,
+  "att_ci_high_pct": -0.119,
+  "median_free": 17,
+  "median_buyer": 21,
+  "median_matched_control": 19
+}

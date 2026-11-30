@@ -1,0 +1,3 @@
+method,coverage,median_width_usd,mean_width_usd,median_ratio_hi_lo,log_q
+Split conformal,0.902,35.4,44.9,5.18,0.778
+CQR,0.91,39.7,49.7,5.67,0.119

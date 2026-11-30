@@ -1,0 +1,4 @@
+model,rmsle,mae_usd,r2_log,seconds
+Baseline (category median),0.654,15.833,0.204,0.032
+Ridge,0.463,11.549,0.601,8.078
+LightGBM,0.478,11.979,0.574,89.912

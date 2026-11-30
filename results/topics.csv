@@ -1,0 +1,12 @@
+topic,topic_words,label,items,median_price,mean_price,share
+1,"new, brand, tags, tag, box",New with tags,6196,25,36.381,0.131
+8,"used, gently, bag, times, authentic",Gently used bags & accessories,3083,21,36.735,0.065
+2,"worn, times, twice, washed, couple",Worn a few times,3957,20,29.341,0.084
+7,"like, new, fits, medium, fit",Like new,2705,20,30.9,0.057
+5,"pink, black, secret, victoria, white",Victoria's Secret PINK & colors,8970,20,30.293,0.19
+6,"great, condition, excellent, perfect, times",Great / excellent condition,4319,20,30.735,0.092
+4,"free, shipping, smoke, home, pet","Shipping, smoke-free home, bundles",5871,19,27.535,0.125
+0,"good, condition, excellent, perfect, stains",Good condition with flaws,1826,18,29.731,0.039
+-1,no clear topic,No clear topic,146,18,28.048,0.003
+3,"size, small, medium, large, women",Size & fit details,6529,18,27.571,0.139
+9,"cute, super, comfy, soft, fit",Cute & comfy (casual),3530,16,23.222,0.075

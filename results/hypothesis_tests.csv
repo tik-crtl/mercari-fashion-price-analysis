@@ -1,0 +1,6 @@
+H,comparison,test,statistic,p_value,effect,effect_size,magnitude,note,significant,null_hypothesis
+H1,Shipping (seller vs buyer pays),Mann-Whitney U,244815468.0,7.59e-240,r,-0.175,small,median $17 (free) vs $21,True,H0: the price distribution is the same whether the seller or the buyer pays shipping.
+H2,Item condition (1-5),Kruskal-Wallis,1039.2,1.16e-223,epsilon^2,0.021,small,"medians: 1: $24, 2: $19, 3: $18, 4: $16, 5: $14",True,H0: the price distribution is the same for all five condition levels.
+H3,Brand listed vs not,Welch t (log price),39.5,0.0,Hedges g,0.378,small,geometric-mean price +31% if branded,True,H0: mean log price is the same for items with and without a brand.
+H4,Description length,Spearman,0.088,5.48e-81,rho,0.088,negligible,items with a real description only,True,H0: description length and price are not monotonically related (rho = 0).
+H5,Shipping x subcategory,Chi-square (dof=24),2047.7,0.0,Cramer's V,0.202,small,25 subcategories,True,H0: who pays shipping is independent of the subcategory.

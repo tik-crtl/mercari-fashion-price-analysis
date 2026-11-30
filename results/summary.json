@@ -1,0 +1,21 @@
+{
+  "rows": 50000,
+  "median_price": 20.0,
+  "mean_price": 29.864,
+  "p90_price": 58.0,
+  "p99_price": 170.0,
+  "max_price": 2000.0,
+  "missing_brand_share": 0.31,
+  "missing_desc_share": 0.057,
+  "distinct_brands": 1227,
+  "brand_groups": 101,
+  "sample_n": 50000,
+  "seed": 42,
+  "topic_test": {
+    "H": 680.0,
+    "p_value": 1.25e-139,
+    "epsilon2": 0.014,
+    "magnitude": "small"
+  },
+  "source": "Google Colab run of notebooks/mercari_fashion_price_analysis.ipynb (SAMPLE_N = 50,000, seed 42)"
+}
