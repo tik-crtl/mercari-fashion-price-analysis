@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Team** | Taiyo Tanaka (individual project) |
-| **Email** | YOUR-EMAIL@uncg.edu |
+| **Email** | t_tanaka@uncg.edu |
 | **GitHub** | [@tik-crtl](https://github.com/tik-crtl) |
 | **Dataset** | [Mercari Price Suggestion Challenge (Kaggle)](https://www.kaggle.com/competitions/mercari-price-suggestion-challenge/data) |
 | **Report** | Streamlit app in `app/` → exported PDF in `report/` |
