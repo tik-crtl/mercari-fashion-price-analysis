@@ -26,7 +26,7 @@ with st.sidebar:
     st.header("LLM settings")
     provider = st.selectbox("Provider", ["gemini", "openai"], format_func={"gemini": "Google Gemini",
                                                                           "openai": "OpenAI"}.get)
-    default_model = {"gemini": "gemini-2.5-flash", "openai": "gpt-4o-mini"}[provider]
+    default_model = {"gemini": "gemini-3.5-flash", "openai": "gpt-4o-mini"}[provider]
     model = st.text_input("Model", default_model)
     env_var = {"gemini": "GOOGLE_API_KEY", "openai": "OPENAI_API_KEY"}[provider]
     secret_key = st.secrets.get(env_var, None) if (ROOT / ".streamlit" / "secrets.toml").exists() else None
@@ -57,7 +57,7 @@ if not key:
 answer = st.session_state.get(f"a_{decision}") or saved.get(decision, {}).get("response")
 if answer:
     st.subheader("AI response")
-    st.markdown(answer)
+    st.markdown(ai.clean_markdown(answer))
 
     st.subheader("My evaluation")
     prev = saved.get(decision, {})
